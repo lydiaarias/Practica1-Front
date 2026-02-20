@@ -1,0 +1,21 @@
+.mainContainer {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    padding: 8px;
+    border: solid 2px #000000;
+    background: linear-gradient(135deg, #ffffff, #000000, #ff0000); 
+    flex-wrap: wrap;
+}
+
+.characterContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px 18px;
+    background-color: #872c2c; 
+    border-radius: 8px;
+    color: #ffffff; 
+    min-width: 200px;
+}
+

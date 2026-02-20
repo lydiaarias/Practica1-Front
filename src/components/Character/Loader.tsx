@@ -1,0 +1,1 @@
+export const Loader = () => <h2>Cargando todos los personajes.</h2>;
